@@ -1,5 +1,2 @@
-(REFORMADO, G.G. 6 DE DICIEMBRE DE 2002) (ACTUALIZADO EN SUS CUOTAS Y TARIFAS, G.G. 1 DE ENERO DE 2013)
-Artículo 102 Bis.- Por la renovación anual de acreditación en el Programa Integral de Reducción de Emisiones Contaminantes, se cobrarán derechos de acuerdo a la siguiente:
-CONCEPTOTARIFA
-Taller autorizado en el Programa Integral de Reducción
-de Emisiones Contaminantes (PIREC). $4,979
+(ADICIONADO, G.G. 29 DE DICIEMBRE DE 2000)
+Artículo 102 Bis.- Por la valuación que se realice para la descarga de aguas residuales, emisiones a la atmósfera y contaminación del suelo se pagará 8 salarios mínimos generales vigentes en el área que (sic) geográfica que corresponda.
