@@ -1,4 +1,1 @@
-Artículo 2.7.- (DEROGADO, G.G. 28 DE ABRIL DE 2026)
-(DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, G.G. 28 DE ABRIL DE 2026)
-CAPITULO QUINTO
-Del Consejo de Salud del Estado de México
+Artículo 2.8.- El Consejo de Salud del Estado de México es una instancia permanente de coordinación, consulta y apoyo para la planeación, programación y evaluación de los servicios de salud.

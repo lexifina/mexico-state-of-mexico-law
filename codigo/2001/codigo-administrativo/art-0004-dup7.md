@@ -1,4 +1,1 @@
-Artículo 4.6.- (DEROGADO, G.G. 6 DE ENERO DE 2021)
-(DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, G.G. 6 DE ENERO DE 2021)
-CAPITULO CUARTO
-Del Consejo Consultivo Estatal de Turismo Sustentable
+Artículo 4.7.- La Secretaría de Ecología otorgará al Consejo, los apoyos necesarios para el cumplimiento de su objeto.
