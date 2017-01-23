@@ -1,7 +1,7 @@
 (REFORMADO PRIMER PÁRRAFO, G.G. 2 DE DICIEMBRE DE 2013)
 Artículo 47 F.- Las normas internacionales de auditoría a que se refiere la fracción II del artículo 47 C de este Código, se consideran cumplidas en la forma siguiente:
-(REFORMADA, G.G. 26 DE ENERO DE 2021)
-I. Las relativas a la capacidad, independencia e imparcialidad profesionales del Contador Público Registrado, cuando su registro se encuentre vigente y no tenga impedimento para dictaminar en términos del artículo 47 E de este Código.
+(ADICIONADA, G.G. 26 DE DICIEMBRE DE 2007)
+I. Las relativas a la capacidad, independencia e imparcialidad profesionales del Contador Público autorizado, cuando su registro se encuentre vigente y no tenga impedimento para dictaminar en términos del artículo 47 E de este Código.
 (ADICIONADA, G.G. 26 DE DICIEMBRE DE 2007)
 II. Las relativas al trabajo profesional, cuando:
 A). La planeación del trabajo y la supervisión de sus ayudantes le permitan allegarse de los elementos de juicio suficientes para fundar su dictamen.
