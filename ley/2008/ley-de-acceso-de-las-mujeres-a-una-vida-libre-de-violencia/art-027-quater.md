@@ -1,2 +1,2 @@
-(REFORMADO, G.G. 3 DE NOVIEMBRE DE 2020)
-Artículo 27 Quater. El Gobierno del Estado, a través de la Secretaría de Salud, deberá desarrollar programas que fomenten la atención integral de la mujer durante el embarazo, el parto, el puerperio o en emergencias obstétricas, y los derechos que tienen las mujeres a decidir libre y responsablemente el número de hijos, su espaciamiento y oportunidad; asimismo instrumentará políticas públicas transversales para prevenir, erradicar y sancionar la violencia obstétrica; deberá también impartir programas de educación y salud sexual y reproductiva.
+(ADICIONADO, G.G. 25 DE JUNIO DE 2015)
+Artículo 27 Quater.- El Gobierno del Estado, a través de la Secretaría de Salud, deberá desarrollar programas que fomenten la atención integral de la mujer durante el embarazo, el parto, el puerperio o en emergencias obstétricas, e instrumentará políticas públicas transversales para prevenir, erradicar y sancionar la violencia obstétrica.
