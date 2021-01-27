@@ -1,8 +1,10 @@
-(ADICIONADO, G.G. 26 DE DICIEMBRE DE 2007)
-Artículo 362 Bis.- Son infracciones y sanciones aplicables a los contadores públicos autorizados:
+(REFORMADO PRIMER PÁRRAFO, G.G. 26 DE ENERO DE 2021)
+Artículo 362-Bis.- Son infracciones y sanciones aplicables a los contadores públicos registrados:
+(ADICIONADA, G.G. 26 DE DICIEMBRE DE 2007)
 I. No observar en los dictámenes que formulen sobre la determinación y pago del Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal la omisión de las contribuciones en el pago de este impuesto en el informe de su situación fiscal respecto al ejercicio fiscal que se dictamina, siempre que dicha omisión sea determinada por las autoridades fiscales en el ejercicio de sus facultades de comprobación mediante resolución que haya quedado firme, y se sancionará con una multa del 10% al 20% de la contribución no observada, sin que dicha multa exceda del doble de los honorarios cobrados por haber formulado el dictamen.
 (REFORMADA, G.G. 20 DE DICIEMBRE DE 2016)
 II. No advertir a los contribuyentes a los que se refiera su opinión plasmada en los dictámenes que formulen sobre la determinación y pago del Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal, si el criterio contenido en dicha opinión es diverso o puede ser contrario a la aplicación de las disposiciones fiscales establecidas en este Código, y se sancionará con una multa de doscientas hasta cuatrocientas veces el valor diario de la Unidad de Medida y Actualización vigente.
+(ADICIONADA, G.G. 26 DE DICIEMBRE DE 2007)
 III. Formular dictamen sobre la determinación y pago del Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal en contravención a lo dispuesto en este Código, lo cual se sancionará conforme a lo siguiente:
 A). Se amonestará al Contador Público cuando:
 1. Presente incompleta la información que deberá contener el dictamen de conformidad con este Código.
@@ -32,6 +34,7 @@ C). Se cancelará definitivamente su registro para formular dictamen, revocándo
 6. No formule dictamen sobre la determinación y pago del Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal en un periodo de tres años continuos.
 (ADICIONADO, G.G. 2 DE DICIEMBRE DE 2013)
 7. Cuando haya obtenido la autorización y registro a que se refiere el artículo 47 D del Código manifestando información falsa ante la autoridad fiscal competente, dicho otorgamiento quedará sin efectos a partir de que quede firme la resolución correspondiente, previa la garantía de audiencia establecida en el artículo 129 del Código de Procedimientos Administrativos del Estado de México, sin perjuicio de la sanción que corresponda.
+(ADICIONADA, G.G. 26 DE DICIEMBRE DE 2007)
 El cómputo de lo dispuesto en el numeral 1, de los incisos A) y B) de la fracción III de ese artículo, se hará por cada actuación del Contador Público, independientemente del contribuyente al que se refieran.
-(REFORMADO, G.G. 3 DE SEPTIEMBRE DE 2010)
-En caso de suspensión temporal o cancelación definitiva de registro a que se refieren los incisos B) y C) de la fracción III de este artículo, la autoridad fiscal competente dará aviso por estrados, o por medio del SEITS si los interesados están autorizados para ello en los términos de la Ley para el Uso de Medios Electrónicos del Estado de México, al colegio profesional o asociación de contadores públicos y, en su caso, a la Federación de Colegios Profesionales a la que pertenezca el Contador Público en cuestión, sin perjuicio de la sanción que corresponda.
+(REFORMADO, G.G. 23 DE DICIEMBRE DE 2019)
+En caso de suspensión temporal o cancelación definitiva del registro a que se refieren los incisos B) y C) de la fracción III de este artículo, la autoridad fiscal competente dará aviso por estrados, o por medio del SEITS si los interesados están autorizados para ello en los términos de la Ley del Gobierno Digital del Estado de México y Municipios, al colegio profesional o asociación de contadores públicos y, en su caso, a la Federación de Colegios Profesionales a la que pertenezca el Contador Público en cuestión, sin perjuicio de la sanción que corresponda.
