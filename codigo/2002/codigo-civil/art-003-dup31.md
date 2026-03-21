@@ -15,6 +15,4 @@ VII. Fecha, hora y lugar de la muerte y todos los informes que se tengan en caso
 VIII. Nombre, número de cédula profesional, domicilio del médico que certifique la defunción y folio del certificado de defunción.
 (REFORMADA, G.G. 7 DE MAYO DE 2015)
 IX. Datos generales del declarante.
-(ADICIONADA, G.G. 28 DE ABRIL DE 2026)
-X. La firma de la persona Oficial del Registro Civil y del declarante, si supiere o pudiere hacerlo o, en su caso, imprimirá su huella digital.
 Aviso al Ministerio Público de muerte violenta
