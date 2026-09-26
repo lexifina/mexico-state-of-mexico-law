@@ -1,1 +1,1 @@
-Artículo 11.6.- El Gobierno del Estado de México procurará que se elimine toda barrera física, social, cultural y económica que implique discriminación en contra de las personas con capacidades diferentes, con el objeto de garantizar su derecho a la igualdad de oportunidades.
+Artículo 11.6.- (DEROGADO POR TRANSITORIO TERCERO DE LA LEY PARA LA PROTECCIÓN, INTEGRACIÓN Y DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL ESTADO DE MÉXICO, G.G. 31 DE AGOSTO DE 2012)

@@ -1,1 +1,1 @@
-Artículo 11.2.- Las disposiciones de este Libro tienen como finalidad procurar el desarrollo personal y la integración plena a la sociedad de las personas con capacidades diferentes.
+Artículo 11.2.- (DEROGADO POR TRANSITORIO TERCERO DE LA LEY PARA LA PROTECCIÓN, INTEGRACIÓN Y DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL ESTADO DE MÉXICO, G.G. 31 DE AGOSTO DE 2012)

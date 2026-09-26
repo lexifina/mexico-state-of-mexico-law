@@ -1,3 +1,4 @@
-Artículo 2.3.- Son autoridades en materia de salud la Secretaría de Salud, el Instituto de Salud del Estado de México y los municipios, en su caso.
+Artículo 2.3.- (DEROGADO, G.G. 28 DE ABRIL DE 2026)
+(DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, G.G. 28 DE ABRIL DE 2026)
 CAPITULO TERCERO
 De la Secretaría de Salud

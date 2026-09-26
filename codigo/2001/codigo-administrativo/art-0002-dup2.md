@@ -1,3 +1,4 @@
-Artículo 2.2.- Las disposiciones de este Libro tienen como finalidad garantizar y proteger el derecho a la salud de la población.
+Artículo 2.2.- (DEROGADO, G.G. 28 DE ABRIL DE 2026)
+(DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, G.G. 28 DE ABRIL DE 2026)
 CAPITULO SEGUNDO
 De las autoridades
