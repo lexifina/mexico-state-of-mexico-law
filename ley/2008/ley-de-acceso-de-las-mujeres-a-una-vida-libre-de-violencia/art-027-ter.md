@@ -9,3 +9,5 @@ VI. Obstaculizar, sin causa médica justificada, el apego de la niña o el niño
 VII. Intervenir quirúrgicamente sin consentimiento o autorización de la paciente, en términos de las disposiciones aplicables.
 VIII. Realizar la esterilización sin el consentimiento voluntario, expreso e informado de la mujer, así como las consecuencias físicas y psicológicas de dicha intervención.
 IX. Cualquier otra forma análoga que lesione o sea susceptible de dañar la dignidad, integridad o libertad de la mujer.
+(ADICIONADA, G.G. 3 DE NOVIEMBRE DE 2020)
+X. Las acciones del personal médico o de cualquier otra persona que vulneren los derechos de las mujeres para decidir libre y responsablemente el número de hijos, su espaciamiento y oportunidad.
